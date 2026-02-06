@@ -45,15 +45,15 @@ const Footer = () => {
             <ul className="flex flex-col gap-4 text-gray-400">
               <li className="flex items-start gap-3">
                 <FaMapMarkerAlt className="text-orange-500 mt-1" />
-                <span>المملكة العربية السعودية، الرياض، شارع التحلية</span>
+                <span>    sana'a Hadah-Street </span>
               </li>
               <li className="flex items-center gap-3">
                 <FaPhoneAlt className="text-orange-500" />
-                <span dir="ltr">+966 50 000 0000</span>
+                <span dir="ltr">+967 778568777</span>
               </li>
               <li className="flex items-center gap-3">
                 <FaWhatsapp className="text-orange-500" />
-                <span dir="ltr">+966 50 111 1111</span>
+                <span dir="ltr">+967 778568777</span>
               </li>
             </ul>
           </div>
