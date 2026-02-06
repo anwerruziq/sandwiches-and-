@@ -67,7 +67,7 @@ const Navbar = () => {
       <div className="max-w-screen-xl mx-auto px-6 md:px-8 flex items-center justify-between h-full">
         {/* Logo */}
         <div className="flex items-center">
-          <img src="/logo.png" alt="شطائر وفطائر" className={`transition-all duration-300 ${scrolled ? 'h-10' : 'h-20'} w-auto`} />
+          <img src="/logo.png" alt="شطائر وفطائر" className={`transition-all duration-300 ${scrolled ? 'h-8' : 'h-16'} w-auto`} />
         </div>
 
         {/* Desktop links */}
